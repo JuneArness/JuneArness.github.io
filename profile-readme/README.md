@@ -5,7 +5,7 @@
 
 **Founder of SAP Development Solutions, LLC**
 
-I build websites, web applications, business tools and digital experiences for organizations, entrepreneurs and creators.
+SAP Development Solutions, LLC is a multidisciplinary technology and business solutions company providing digital, technical, creative and operational services to organizations, entrepreneurs and individuals.
 
 [Portfolio](https://junearness.github.io/) · [SAP Development Solutions](https://junearness.github.io/sap-development-solutions/) · [LinkedIn](https://www.linkedin.com/in/stephen-parks-jr) · [Email](mailto:sapdevelopmentsolutions@gmail.com)
 
@@ -13,13 +13,18 @@ I build websites, web applications, business tools and digital experiences for o
 
 ---
 
-## What I build
+## Services & capabilities
 
-- **Websites:** responsive business, organization, creator and community websites.
-- **Web applications:** interactive tools, portals, dashboards and browser-based experiences.
-- **Business technology:** digital workflows, e-commerce experiences and operational tools.
-- **Creative platforms:** artist, entertainment, media and community-focused websites.
-- **Technical operations:** troubleshooting, deployment support, documentation and website recovery coordination.
+- **Technology & software:** custom websites, applications, programming, e-commerce, portals and workflow tools.
+- **AI, automation & business intelligence:** AI-enabled tools, automated workflows, prospect research, lead qualification, lead-generation systems and analytics.
+- **Web & digital solutions:** responsive design, UI/UX, hosting, domains, website management and digital strategy.
+- **Business technology:** POS systems, databases, cloud solutions, integrations and operational technology.
+- **Cybersecurity & technical operations:** security remediation, backups, maintenance, troubleshooting, recovery, testing and deployment support.
+- **Creative & multimedia:** graphic design, branding, digital media, audio engineering and video engineering.
+- **Business & strategic services:** business formation support, marketing, business development and project management.
+- **Data & administrative services:** data entry, data management, documentation, reporting and operational support.
+
+Our work is tailored to each engagement, from planning and implementation through ongoing support.
 
 ## Selected work
 
@@ -53,7 +58,7 @@ I build websites, web applications, business tools and digital experiences for o
 
 ## Connect
 
-For project inquiries, contact **SAP Development Solutions, LLC**:
+For technology, business, creative and operational service inquiries, contact **SAP Development Solutions, LLC**:
 
 - Email: [sapdevelopmentsolutions@gmail.com](mailto:sapdevelopmentsolutions@gmail.com)
 - Portfolio: [junearness.github.io](https://junearness.github.io/)
